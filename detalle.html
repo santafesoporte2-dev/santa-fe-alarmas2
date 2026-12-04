@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Fe Alarmas | Detalle de Productos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-contact-strip">
+            <span><i class="fa-solid fa-phone"></i> 993 311 5363</span>
+            <span><i class="fa-solid fa-envelope"></i> rverac@santafecorporativo.com</span>
+        </div>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo-link-combined">
+                    <img src="images/logo.png" alt="Icono Santa Fe" class="brand-icon-img" onerror="this.src='https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=100&q=80';">
+                    <div class="logo-text-group">
+                        <span class="logo-top-text">SANTA FE</span>
+                        <span class="logo-bottom-text">ALARMAS</span>
+                    </div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">INICIO</a></li>
+                <li><a href="promociones.html">PROMOCIONES</a></li>
+                <li><a href="productos.html">PRODUCTOS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="full-page-container">
+        <div class="category-top-bar">
+            <a href="productos.html" class="btn-regresar" style="text-decoration: none;"><i class="fa-solid fa-arrow-left"></i> Regresar</a>
+            <h1 id="category-page-title" class="full-page-title" style="margin-bottom:0;">Título de la Categoría</h1>
+        </div>
+        <p class="full-page-desc">Explora todos los modelos y sistemas disponibles en esta categoría:</p>
+        <div id="full-page-grid" class="subproducts-grid"></div>
+    </div>
+
+    <a href="https://wa.me/529933115363?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20más%20información." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <p><span>Dirección:</span> Av. Méndez 1610 Int. 6 Planta alta frente a TELMEX, Col. Jesús García, Villahermosa, Tabasco</p>
+                <p><span>Teléfono:</span> 993 311 5363 / 993 3514342</p>
+                <p><span>Correo:</span> rverac@santafecorporativo.com</p>
+            </div>
+            <div class="footer-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.9774351659854!2d-92.9365!3d17.9942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85eecc5a6c38b2d1%3A0x6b1df36a8d79cb80!2sAv.%20Gregorio%20M%C3%A9ndez%20Maga%C3%B1a%201610%2C%20Jes%C3%BAs%20Garc%C3%ADa%2C%2086040%20Villahermosa%2C%20Tab.%2C%20Mexico!5e0!3m2!1ses!2smx!4v1700000000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 <span>Santa Fe Alarmas</span>. Todos los derechos reservados.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <!-- CHATBOT 24/7 SANTA FE ALARMAS -->
+<div class="sf-chatbot-wrapper" id="sfChatbot">
+    <button type="button" class="sf-chatbot-toggle" id="sfChatbotToggle" aria-label="Abrir chat de atención">
+        <i class="fa-solid fa-comments"></i>
+        <span>Chat 24/7</span>
+    </button>
+
+    <div class="sf-chatbot-window" id="sfChatbotWindow" aria-live="polite">
+        <div class="sf-chatbot-header">
+            <div>
+                <strong>Asistente Santa Fe Alarmas</strong>
+                <small>Disponible 24/7 · Atención humana en horario laboral</small>
+            </div>
+            <button type="button" class="sf-chatbot-close" id="sfChatbotClose" aria-label="Cerrar chat">&times;</button>
+        </div>
+
+        <div class="sf-chatbot-messages" id="sfChatbotMessages"></div>
+
+        <div class="sf-chatbot-quick-replies" id="sfChatbotQuickReplies">
+            <button type="button" data-q="horario">Horario de atención</button>
+            <button type="button" data-q="servicios">Servicios</button>
+            <button type="button" data-q="ubicacion">Ubicación</button>
+            <button type="button" data-q="cotizar">Cotizar</button>
+        </div>
+
+        <form class="sf-chatbot-form" id="sfChatbotForm">
+            <input type="text" id="sfChatbotInput" placeholder="Escribe tu duda..." autocomplete="off" required>
+            <button type="submit" aria-label="Enviar mensaje"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

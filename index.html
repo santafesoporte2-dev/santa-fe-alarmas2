@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santa Fe Alarmas | Inicio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Enlace a los estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+    <header>
+        <div class="header-contact-strip">
+            <span><i class="fa-solid fa-phone"></i> 933 311 5363 / 933 399 7353</span>
+            <span><i class="fa-solid fa-envelope"></i> contacto@santafecorporativo.com</span>
+        </div>
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="index.html" class="logo-link-combined">
+                    <img src="images/logo.png" alt="Icono Santa Fe" class="brand-icon-img" onerror="this.src='https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=100&q=80';">
+                    <div class="logo-text-group">
+                        <span class="logo-top-text">SANTA FE</span>
+                        <span class="logo-bottom-text">ALARMAS</span>
+                    </div>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">INICIO</a></li>
+                <li><a href="promociones.html">PROMOCIONES</a></li>
+                <li><a href="productos.html">PRODUCTOS</a></li>
+                <li><a href="contacto.html">CONTACTO</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CARRUSEL DE PROMOCIONES PRINCIPAL (SOLO IMÁGENES LIMPIAS) -->
+    <section class="hero-carousel">
+        <div class="carousel-inner" id="carousel-container">
+            <div class="carousel-slide active">
+                <img src="images/promo1.jpg" alt="Promoción 1 Santa Fe Alarmas">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/promo2.jpg" alt="Promoción 2 Santa Fe Alarmas">
+            </div>
+            <div class="carousel-slide">
+                <img src="images/promo3.jpeg" alt="Promoción 3 Santa Fe Alarmas">
+            </div>
+        </div>
+        <button class="carousel-control prev" id="prev-slide"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-control next" id="next-slide"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="carousel-indicators" id="carousel-dots"></div>
+    </section>
+
+    <!-- SECCIÓN DE PRODUCTOS EN PIRÁMIDE INVERTIDA (3 ARRIBA, 2 ABAJO CENTRADOS) -->
+    <h2 class="section-title">CONOCE NUESTRAS  <span>SOLUCIONES EN ACCIÓN</span></h2>
+    
+   <!-- Fila Superior (3 productos estilo reel) -->
+    <div class="products-container products-top-row">
+        
+        <!-- 1. Kit de Cámaras -->
+        <div class="reel-product-card">
+            <div class="reel-video-frame">
+                <video class="sf-reel-video" src="videos/cat-camaras.mp4" autoplay loop muted playsinline></video>
+                
+                <button type="button" class="reel-control-btn reel-play-btn" aria-label="Reproducir o pausar video">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+                <button type="button" class="reel-control-btn reel-mute-btn" aria-label="Activar o silenciar sonido">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+            </div>
+            <div class="reel-card-body">
+                <h3>Alta definición en la palma de tu mano</h3>
+                <p>Cámara cubo 3MP con visión remota 24/7. Conecta, configura y mira lo que pasa en tu hogar desde donde estés.</p>
+                <a href="https://wa.me/529333115363?text=Hola,%20me%20interesa%20cotizar%20el%20Kit%20de%20Cámaras%20HD%20Residencial%20(CCTV)." target="_blank" class="reel-wa-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- 2. Alarmas Inteligentes -->
+        <div class="reel-product-card">
+            <div class="reel-video-frame">
+                <video class="sf-reel-video" src="videos/cat-alarmas.mp4" autoplay loop muted playsinline></video>
+                
+                <button type="button" class="reel-control-btn reel-play-btn" aria-label="Reproducir o pausar video">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+                <button type="button" class="reel-control-btn reel-mute-btn" aria-label="Activar o silenciar sonido">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+            </div>
+            <div class="reel-card-body">
+                <h3>Seguridad visible y confiable</h3>
+                <p>Cámara tipo bala en tecnología TurboHD con imagen clara y resistencia exterior para resguardar accesos, patios y fachadas.</p>
+                <a href="https://wa.me/529333115363?text=Hola,%20me%20interesa%20cotizar%20Alarmas%20Inteligentes." target="_blank" class="reel-wa-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- 3. Rastreo Satelital -->
+        <div class="reel-product-card">
+            <div class="reel-video-frame">
+                <video class="sf-reel-video" src="videos/cat-gps.mp4" autoplay loop muted playsinline></video>
+                
+                <button type="button" class="reel-control-btn reel-play-btn" aria-label="Reproducir o pausar video">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+                <button type="button" class="reel-control-btn reel-mute-btn" aria-label="Activar o silenciar sonido">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+            </div>
+            <div class="reel-card-body">
+                <h3>Habla y coordina al momento</h3>
+                <p>Radios portátiles compactos y ligeros, ideales para coordinar operaciones en piso, almacén, eventos o seguridad al instante.</p>
+                <a href="https://wa.me/529333115363?text=Hola,%20me%20interesa%20cotizar%20Rastreo%20Satelital%20(GPS)." target="_blank" class="reel-wa-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fila Inferior (2 productos centrados estilo reel) -->
+    <div class="products-container products-bottom-row">
+        
+        <!-- 4. Sistema de Seguridad Perimetral -->
+        <div class="reel-product-card">
+            <div class="reel-video-frame">
+                <video class="sf-reel-video" src="videos/cat-perimetral.mp4" autoplay loop muted playsinline></video>
+                
+                <button type="button" class="reel-control-btn reel-play-btn" aria-label="Reproducir o pausar video">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+                <button type="button" class="reel-control-btn reel-mute-btn" aria-label="Activar o silenciar sonido">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+            </div>
+            <div class="reel-card-body">
+                <h3>Un solo toque, alerta instantánea</h3>
+                <p>Botón de pánico o de control. Activa sirenas, luces o notificaciones críticas al instante con un simple clic.</p>
+                <a href="https://wa.me/529333115363?text=Hola,%20me%20interesa%20cotizar%20Sistema%20de%20Seguridad%20Perimetral." target="_blank" class="reel-wa-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+
+        <!-- 5. Barreras Vehiculares -->
+        <div class="reel-product-card">
+            <div class="reel-video-frame">
+                <video class="sf-reel-video" src="videos/cat-barreras.mp4" autoplay loop muted playsinline></video>
+                
+                <button type="button" class="reel-control-btn reel-play-btn" aria-label="Reproducir o pausar video">
+                    <i class="fa-solid fa-pause"></i>
+                </button>
+                <button type="button" class="reel-control-btn reel-mute-btn" aria-label="Activar o silenciar sonido">
+                    <i class="fa-solid fa-volume-xmark"></i>
+                </button>
+            </div>
+            <div class="reel-card-body">
+                <h3>ALULA - Panel de Seguridad Inalámbrico</h3>
+                <p>Gestiona toda tu seguridad y automatización desde una pantalla táctil intuitiva y aplicación móvil.</p>
+                <a href="https://wa.me/529333115363?text=Hola,%20me%20interesa%20cotizar%20Barreras%20Vehiculares." target="_blank" class="reel-wa-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Cotizar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN: QUIÉNES SOMOS CON LOGOTIPO Y FRASE INSTITUCIONAL -->
+    <section class="quienes-somos-section">
+        <div class="quienes-somos-container">
+            <h2 class="section-title">¿Quiénes <span>Somos?</span></h2>
+            <div class="quienes-somos-card">
+                <div class="quienes-somos-grid">
+                    
+                    <!-- LOGOTIPO REAL DE LA EMPRESA A LA IZQUIERDA -->
+                    <div class="quienes-somos-logo-box">
+                        <img src="images/logo.png" alt="Santa Fe Alarmas Logo" onerror="this.src='https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=300&q=80';">
+                    </div>
+
+                    <!-- TEXTO DESCRIPTIVO A LA DERECHA -->
+                    <div class="quienes-somos-text-box">
+                        <h3 class="quienes-subtitle-red">Es más grande quien sirve mejor</h3>
+                        <p>
+                            Somos una empresa de seguridad que te brinda <strong>los más avanzados sistemas de seguridad</strong> y automatización contra robos, asaltos y emergencias, integrado a cámaras por internet, cercas eléctricas, sistemas contra incendio, con monitoreo las 24 horas los 365 días del año en tiempo real.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/529333115363?text=Hola,%20vi%20su%20página%20web%20y%20me%20gustaría%20más%20información." class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- CHATBOT 24/7 SANTA FE ALARMAS -->
+<div class="sf-chatbot-wrapper" id="sfChatbot">
+    <button type="button" class="sf-chatbot-toggle" id="sfChatbotToggle" aria-label="Abrir chat de atención">
+        <i class="fa-solid fa-comments"></i>
+        <span>Chat 24/7</span>
+    </button>
+
+    <div class="sf-chatbot-window" id="sfChatbotWindow" aria-live="polite">
+        <div class="sf-chatbot-header">
+            <div>
+                <strong>Asistente Santa Fe Alarmas</strong>
+                <small>Disponible 24/7 · Atención humana en horario laboral</small>
+            </div>
+            <button type="button" class="sf-chatbot-close" id="sfChatbotClose" aria-label="Cerrar chat">&times;</button>
+        </div>
+
+        <div class="sf-chatbot-messages" id="sfChatbotMessages"></div>
+
+        <div class="sf-chatbot-quick-replies" id="sfChatbotQuickReplies">
+            <button type="button" data-q="horario">Horario de atención</button>
+            <button type="button" data-q="servicios">Servicios</button>
+            <button type="button" data-q="ubicacion">Ubicación</button>
+            <button type="button" data-q="cotizar">Cotizar</button>
+        </div>
+
+        <form class="sf-chatbot-form" id="sfChatbotForm">
+            <input type="text" id="sfChatbotInput" placeholder="Escribe tu duda..." autocomplete="off" required>
+            <button type="submit" aria-label="Enviar mensaje"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+    </div>
+</div>
+
+<!-- Botones flotantes de redes sociales - Santa Fe Alarmas -->
+<div class="social-floating-container" aria-label="Redes sociales de Santa Fe Alarmas">
+  <a
+    href="https://www.instagram.com/santafe.alarmas?jplx=MWZ3N2w0OGx6bHRybQ=="
+    target="_blank"
+    rel="noopener noreferrer"
+    class="social-float-btn instagram-btn"
+    title="Instagram - Santa Fe Alarmas"
+    aria-label="Visitar Instagram de Santa Fe Alarmas"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5Zm8.88 2.25a1.13 1.13 0 1 1 0 2.25 1.13 1.13 0 0 1 0-2.25ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Z" />
+    </svg>
+  </a>
+
+  <a
+    href="https://www.facebook.com/SantaFeAlarmas?locale=es_LA"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="social-float-btn facebook-btn"
+    title="Facebook - Santa Fe Alarmas"
+    aria-label="Visitar Facebook de Santa Fe Alarmas"
+  >
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14A22.8 22.8 0 0 0 14.31 4c-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32Z" />
+    </svg>
+  </a>
+</div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <p><span>Dirección:</span> Av. Méndez 1610 Int. 6 Planta alta frente a TELMEX, Col. Jesús García, Villahermosa, Tabasco</p>
+                <p><span>Teléfono:</span> 933 311 5363 / 933 399 7353</p>
+                <p><span>Correo:</span> contacto@santafecorporativo.com</p>
+            </div>
+            <div class="footer-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3782.9774351659854!2d-92.9365!3d17.9942!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85eecc5a6c38b2d1%3A0x6b1df36a8d79cb80!2sAv.%20Gregorio%20M%C3%A9ndez%20Maga%C3%B1a%201610%2C%20Jes%C3%BAs%20Garc%C3%ADa%2C%2086040%20Villahermosa%2C%20Tab.%2C%20Mexico!5e0!3m2!1ses!2smx!4v1700000000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 <span>Santa Fe Alarmas</span>. Todos los derechos reservados.</p></div>
+        <!-- 1. Enlaces para colocar dentro de tu <footer> -->
+<div class="sf-legal-links">
+    <button type="button" class="sf-legal-link-btn" data-legal-modal="privacidad">Aviso de Privacidad</button>
+    <span class="sf-legal-sep">|</span>
+    <button type="button" class="sf-legal-link-btn" data-legal-modal="terminos">Términos y Condiciones</button>
+</div>
+
+<!-- 2. Ventana Modal Legal (pegar antes de </body>) -->
+<div id="sf-legal-modal" class="sf-legal-overlay" aria-hidden="true">
+    <div class="sf-legal-dialog" role="dialog" aria-modal="true" aria-labelledby="sf-legal-title">
+        <div class="sf-legal-header">
+            <h3 id="sf-legal-title">Aviso de Privacidad</h3>
+            <button type="button" id="sf-legal-close" class="sf-legal-close" aria-label="Cerrar">&times;</button>
+        </div>
+        <div id="sf-legal-body" class="sf-legal-body"></div>
+        <div class="sf-legal-footer">
+            <button type="button" id="sf-legal-accept" class="sf-legal-accept-btn">Entendido</button>
+        </div>
+    </div>
+</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
